@@ -1,0 +1,7 @@
+{
+  "name": "Thai-Myanmar Flashcard Builder",
+  "description": "An AI-powered learning app that converts photos of Thai study materials into interactive flashcards with Myanmar translations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
